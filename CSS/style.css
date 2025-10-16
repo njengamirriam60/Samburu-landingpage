@@ -1,0 +1,263 @@
+/* ============= GLOBAL STYLES ============= */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #fafafa;
+  color: #222;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Theme Colors: Red, Black, White, Blue, Earthy tones */
+:root {
+  --red: #c0392b;
+  --blue: #1a5276;
+  --earth: #a9742b;
+  --white: #fff;
+  --black: #000;
+}
+
+/* ============= HEADER ============= */
+header {
+  background: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  width: 60px;
+  height: auto;
+  margin-right: 10px;
+}
+
+header h1 {
+  color: var(--red);
+  font-size: 1.2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: var(--black);
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+/* ============= HERO SECTION ============= */
+.hero {
+  background: url('../images/samburu-hero.jpeg') no-repeat center center/cover;
+  height: 90vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  z-index: 1;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin: 10px 0 20px;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-primary {
+  background-color: var(--red);
+  color: var(--white);
+}
+
+.btn-secondary {
+  background-color: var(--blue);
+  color: var(--white);
+  margin-left: 10px;
+}
+
+.btn-primary:hover {
+  background-color: #e74c3c;
+}
+
+.btn-secondary:hover {
+  background-color: #2471a3;
+}
+
+/* ============= LEADERSHIP SECTION ============= */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--red);
+  margin-bottom: 40px;
+}
+
+.leadership {
+  padding: 60px 80px;
+  background-color: #fff;
+}
+
+.leaders {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.leader-card {
+  background: #fafafa;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+  width: 280px;
+}
+
+.leader-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.leader-card h3 {
+  color: var(--blue);
+  margin-top: 10px;
+}
+
+.leader-card p.bio {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ============= SERVICES SECTION ============= */
+.services {
+  padding: 60px 80px;
+  background-color: #f4f4f4;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: #fff;
+  border-left: 6px solid var(--red);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.service-card h4 {
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+/* ============= PROJECTS SECTION ============= */
+.projects {
+  padding: 60px 80px;
+  background-color: #fff;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project-info {
+  padding: 15px;
+}
+
+/* ============= FOOTER ============= */
+footer {
+  background: var(--blue);
+  color: var(--white);
+  padding: 40px 80px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.footer-column h4 {
+  margin-bottom: 10px;
+  color: var(--earth);
+}
+
+.social-links a {
+  color: var(--white);
+  margin-right: 8px;
+  font-weight: 500;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: hsl(0, 61%, 41%);
+}
